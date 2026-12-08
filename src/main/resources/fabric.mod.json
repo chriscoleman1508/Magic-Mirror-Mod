@@ -3,15 +3,15 @@
 	"id": "magic-mirror",
 	"version": "${version}",
 	"name": "Magic Mirror",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "Adds the Magic Mirror and Recall Potion from Terraria",
 	"authors": [
-		"Me!"
+		"MegadudeCC"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
 		"sources": "https://github.com/FabricMC/fabric-example-mod"
 	},
-	"license": "CC0-1.0",
+	"license": "MIT",
 	"icon": "assets/magic-mirror/icon.png",
 	"environment": "*",
 	"entrypoints": {
@@ -31,7 +31,7 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.3",
+		"minecraft": "~26.4",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
