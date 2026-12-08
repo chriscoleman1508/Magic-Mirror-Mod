@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:brewing",
+  "input": {
+    "item": "minecraft:potion",
+    "potion_contents": {
+      "potions": "minecraft:awkward"
+    }
+  },
+  "output": {
+    "id": "magic-mirror:recall_potion",
+    "count": 1
+  },
+  "reagent": {
+    "item": "minecraft:ender_pearl"
+  }
+}

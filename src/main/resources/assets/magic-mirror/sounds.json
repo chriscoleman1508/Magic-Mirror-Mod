@@ -1,0 +1,6 @@
+{
+  "magic_mirror_sound": {
+    "subtitle": "sound.magic-mirror.magic_mirror_sound",
+    "sounds": ["magic-mirror:magic_mirror_sound"]
+  }
+}

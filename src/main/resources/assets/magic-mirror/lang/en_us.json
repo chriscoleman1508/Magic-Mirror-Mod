@@ -1,0 +1,6 @@
+{
+  "item.magic-mirror.magic_mirror": "Magic Mirror",
+  "item.magic-mirror.recall_potion": "Recall Potion",
+  "sound.magic-mirror.magic_mirror_sound": "Recall Sound",
+  "itemTooltip.magic-mirror.magic_mirror": "Teleports you to your spawn point on use"
+}
