@@ -20,5 +20,7 @@ When right clicked they teleport you to your spawn point:
 ![Recall potion demo](https://cdn.modrinth.com/data/cached_images/6aa1d5b9913ff9bd826ea17108e3eef4b45b04ae.gif)
 
 
+Please document any bugs or suggestions you have here on GitHub
+
 Recall Potion texture, Magic Mirror texutre, and Teleport sound from Terraria.
 Particles from Fabric Documentation.
