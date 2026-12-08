@@ -1,4 +1,7 @@
 # Magic-Mirror-Mod
+
+Download on Modrinth: https://modrinth.com/mod/magicmirrormod
+
 This mod adds the Magic Mirror and Recall Potion from Terraria into Minecraft! 
 
 
